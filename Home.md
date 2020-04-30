@@ -16,10 +16,10 @@ Welcome to the 2020OSS_mini_project wiki!
 * 작성: 이태영
 *메뉴 데이터를 관리하기 위한 구조체와 CRUD 함수 프로토타입 정의
 *구조체
-    -메뉴 이름
-    -메뉴 가격
-    -사이즈 (S/M/L)
-    -종류 (ICE/HOT)
+    1. 메뉴 이름
+    2. 메뉴 가격
+    3. 사이즈 (S/M/L)
+    4. 종류 (ICE/HOT)
 - int cafemenu() //사용할 옵션을 선택하는 함수
 - int addmenu(MENU *t) //새로운 메뉴를 등록하는 함수
 - void radmenu(MENU t) //메뉴를 조회하는 함수
@@ -45,5 +45,5 @@ Welcome to the 2020OSS_mini_project wiki!
 ***
 4. manager.c
 
-*작성: 임형빈
+* 작성: 임형빈
 * manager.h에서 정의된 함수 구현
