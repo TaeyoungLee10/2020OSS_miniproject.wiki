@@ -12,6 +12,7 @@ Welcome to the 2020OSS_mini_project wiki!
 * hello2.c : 이태영 학우님의 자기소개
 ***
 2. product.h
+
 * 작성: 이태영
 *메뉴 데이터를 관리하기 위한 구조체와 CRUD 함수 프로토타입 정의
 *구조체
@@ -27,10 +28,12 @@ Welcome to the 2020OSS_mini_project wiki!
 - int select_data_no(MENU *t[], int count) //메뉴 리스트에서 특정 메뉴를 택하는 함수
 ***
 3. product.c
+
 * 작성: 이태영
 * product.h에서 정의된 함수 구현
 ***
 4. manager.h
+
 * 작성: 임형빈
 * 저장, 불러오기, 검색 등 추가적인 함수 기능들을 프로토타입으로 정의
 - int loadData(MENU *t[]) //저장된 파일을 불러오는 함수
@@ -41,5 +44,6 @@ Welcome to the 2020OSS_mini_project wiki!
 - void searchType(MENU *t[], int count) //원하는 메뉴검색(타입)
 ***
 4. manager.c
+
 *작성: 임형빈
 * manager.h에서 정의된 함수 구현
