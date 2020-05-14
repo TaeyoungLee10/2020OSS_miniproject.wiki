@@ -27,7 +27,7 @@ Welcome to the 2020OSS_mini_project wiki!
 ***
 **2. product.h**
 * 작성자: 이태영
-* 개발일정: 2020/04/19~2020/05/04
+* 개발일정: 2020/04/29~2020/05/04
 * 메뉴 데이터를 관리하기 위한 구조체와 CRUD 함수 프로토타입 정의
 * 구조체
     1. 메뉴 이름
@@ -44,12 +44,12 @@ Welcome to the 2020OSS_mini_project wiki!
 ***
 **3. product.c**
 * 작성자: 이태영
-* 개발일정: 2020/04/19~2020/05/06
+* 개발일정: 2020/04/29~2020/05/06
 * product.h에서 정의된 함수 구현
 ***
 **4. manager.h**
 * 작성자: 임형빈
-* 개발일정: 
+* 개발일정: 2020/04/29~2020/05/06
 * 저장, 불러오기, 검색 등 추가적인 함수 기능들을 프로토타입으로 정의
 - int loadData(MENU *t[]) //저장된 파일을 불러오는 함수
 - void saveData(MENU *t[], int count) //파일을 저장하는 함수
@@ -60,7 +60,7 @@ Welcome to the 2020OSS_mini_project wiki!
 ***
 **4. manager.c**
 * 작성자: 임형빈
-* 개발일정: 
+* 개발일정: 2020/04/29~2020/05/06
 * manager.h에서 정의된 함수 구현
 ***
 **5. 추가 기능 구현**
@@ -71,3 +71,9 @@ Welcome to the 2020OSS_mini_project wiki!
 * product.c: addmenu 및 updatemenu 함수에 타입(ICE/HOT) 입력을 검사하는 코드 구현
     + 작성자: 임형빈
     + 기간: 2020/05/06
+***
+**6. 최종 개발일정 정리**
+* ~4/30 : 개발 repository 생성 및 함수 프로토타입 구현
+* ~5/07 : 함수 구현 및 테스트 진행 (CRUD 및 file load/save함수)
+* ~5/14 : 나머지 함수 (search) 구현 및 테스트 진행
+* ~5/14 : 오류 픽스 및 예외처리 수정
